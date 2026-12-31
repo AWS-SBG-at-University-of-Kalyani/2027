@@ -1,13 +1,12 @@
 # 2027
 
+The clock strikes twelve.
+
 🎉 Happy New Year 2027!
 
-The year is fresh; the backlog and unfinished project are not. After cloning,
-make the joke's files private with:
+Outside, the fireworks bloom in the same pattern as last year.
 
-```sh
-chmod 600 backlogs unfinished_project .history
-```
+Inside, the backlog is waiting. The project is still unfinished. Somewhere
+in the dark, a familiar command appears in the history again.
 
-Git does not preserve these private file permissions, so run this command to
-recreate the `-rw-------` listing.
+The clock strikes twelve.
